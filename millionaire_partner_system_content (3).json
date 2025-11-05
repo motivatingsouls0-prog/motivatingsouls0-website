@@ -1,0 +1,120 @@
+{
+  "product_name": "The Millionaire Partner System",
+  "affiliate_link": "https://millionairepartnership.com/webclass-d24#aff=dseymore0221",
+  "tagline": "Your \"Done-for-You\" Shortcut to High-Ticket Affiliate Commissions.",
+  "sections": [
+    {
+      "id": "pain_points",
+      "title": "Does This Sound Familiar?",
+      "content_type": "list",
+      "icon": "fa-solid fa-square-xmark",
+      "items": [
+        "Tired of the 9-to-5 grind with no real reward?",
+        "Overwhelmed by \"information overload\" (funnels, tech, code)?",
+        "Tried other \"systems\" that promised the world but delivered nothing?",
+        "Worried you'll never build real passive income?"
+      ]
+    },
+    {
+      "id": "problem_solution",
+      "title": "Why Most People Fail at Affiliate Marketing",
+      "content_type": "comparison",
+      "comparison_items": [
+        {
+          "heading": "The \"Grind\" Method",
+          "details": "Building complex funnels, writing daily emails, finding products, buying expensive ads... all by yourself. The result? Burnout."
+        },
+        {
+          "heading": "The \"Partner\" Method",
+          "details": "Leveraging a proven system where 95% of the work is done for you by a 7-figure expert. Your only job is to plug in."
+        }
+      ]
+    },
+    {
+      "id": "system_overview",
+      "title": "The Solution: Millionaire Partner System",
+      "content_type": "text_block",
+      "heading": "Your \"Business-in-a-Box\"",
+      "paragraphs": [
+        "This isn't just another course. It's a complete, 100% done-for-you (DFY) system that lets you clone a 7-figure affiliate business.",
+        "No creating websites, no writing sales copy, and no technical setup. It's all handled for you."
+      ]
+    },
+    {
+      "id": "how_it_works",
+      "title": "How It Works: Your 3-Step Shortcut",
+      "content_type": "step_by_step",
+      "steps": [
+        {
+          "step_number": 1,
+          "title": "ACTIVATE",
+          "icon": "fa-solid fa-mouse-pointer",
+          "description": "Get instant access to the pre-built, high-converting funnels with your affiliate links already in place."
+        },
+        {
+          "step_number": 2,
+          "title": "TRAFFIC",
+          "icon": "fa-solid fa-chart-line",
+          "description": "Use the step-by-step free traffic training to get consistent leads and visitors to your new funnels."
+        },
+        {
+          "step_number": 3,
+          "title": "EARN",
+          "icon": "fa-solid fa-sack-dollar",
+          "description": "The system automatically follows up, sells, and delivers. You earn high-ticket commissions."
+        }
+      ]
+    },
+    {
+      "id": "what_is_included",
+      "title": "What's Included in the System?",
+      "content_type": "features",
+      "highlight": "100% Done-For-You",
+      "description": "No Guesswork. Just Results.",
+      "details": "You get the DFY Funnels, DFY Email Marketing, DFY Products, and DFY Traffic Training. It's a complete platform designed to remove all the guesswork."
+    },
+    {
+      "id": "testimonial",
+      "title": "What Our New Partners Are Saying",
+      "content_type": "quote",
+      "quote": "\"I made my first $1,000+ commission within a few weeks! This is the first system that *actually* works.\"",
+      "attribution": "Real User Testimonial"
+    },
+    {
+      "id": "bonuses",
+      "title": "Limited Time: Get These Bonuses Today!",
+      "content_type": "list",
+      "icon": "fa-solid fa-gift",
+      "items": [
+        "Bonus #1: 7-Figure Case Studies (Value: $997)",
+        "Bonus #2: Free \"Auto-Pilot\" Traffic App (Value: $1,997)",
+        "Bonus #3: Live Mastermind Coaching (Value: $2,997)",
+        "Bonus #4: Exclusive Expert Interviews (Value: Priceless)"
+      ]
+    },
+    {
+      "id": "guarantee",
+      "title": "Your Investment is 100% Risk-Free",
+      "content_type": "guarantee",
+      "guarantees": [
+        {
+          "heading": "30-Day Money-Back Guarantee",
+          "details": "Try the entire Millionaire Partner System for 30 days. If you're not thrilled, you get 100% of your money back. No questions asked."
+        },
+        {
+          "heading": "The \"Partner\" Promise",
+          "details": "We are so confident this will work for you that we are taking on all the risk. You have nothing to lose and a full-time income to gain."
+        }
+      ]
+    },
+    {
+      "id": "final_cta",
+      "title": "Get Instant Access Now",
+      "content_type": "cta_block",
+      "cta_text": "Click The Button Below To Clone The Entire System Before We Close This Offer.",
+      "button_text": "GET INSTANT ACCESS NOW",
+      "footer_question": "Ready To Partner?",
+      "footer_tagline": "Your new life is one click away. Don't wait."
+    }
+  ]
+}
